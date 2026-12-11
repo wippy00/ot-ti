@@ -1,0 +1,13 @@
+#ifndef TASK_CONFIG_H
+#define TASK_CONFIG_H
+
+#include <FreeRTOS.h>
+#include <task.h>
+
+#define TASK_CONFIG_APP_TASK_PRIORITY   (tskIDLE_PRIORITY + 2)
+#define TASK_CONFIG_OT_TASK_PRIORITY    (tskIDLE_PRIORITY + 3)
+
+#define TASK_CONFIG_APP_TASK_STACK_WORDS 2048
+#define TASK_CONFIG_OT_TASK_STACK_WORDS  2048
+
+#endif

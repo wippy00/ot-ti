@@ -1,0 +1,9 @@
+build*
+output
+
+# Local IDE / agent files
+.claude/
+.mcp.json
+.theia/
+.vscode/
+CLAUDE.md
